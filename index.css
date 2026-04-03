@@ -1,0 +1,15 @@
+*{
+    background-color: aquamarine;
+    text-align: center;
+
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: rgb(203, 153, 37);
+    border: 1px solid black;
+    margin-top: 40px;
+    
+}
+
